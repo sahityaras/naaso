@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2025-11-22T11:49:05Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20251122114905</dc:identifier>
+    <dc:title>नासो</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">गुरुप्रसाद मैनाली</dc:creator>
+    <dc:date>2025-11-22T11:49:05Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="साझा प्रकाशन"></meta>
+    <meta name="source_edition" content="पाँचौँ"></meta>
+    <meta name="source_year" content="२०७६"></meta>
+    <meta name="source_isbn" content="978-9937-32-189-1"></meta>
+    <meta name="book_about" content="गुरुप्रसाद मैदानीको 'नासो' नेपाली कथासाहित्यमध्यको एक अग्रगण्य कृति हो, जसले ग्रामीण नेपाली समाजका यथार्थ, परम्परा, सामाजिक व्यवहार र मानवीय संवेदनालाई सरल तर गहिरो शैलीमा प्रस्तुत गर्दछ । यस कृतिमा समावेश कथाहरू छोटा भए पनि तिनले उठाएका विषयवस्तु अत्यन्त व्यापक र जीवन्त छन् । यस पुस्तकको मुख्य विशेषता भनेको नेपाली गाउँ-जीवनको स्पष्ट चित्रण, प्राकृतिक संवाद र पात्रहरूको प्रामाणिक मनोवैज्ञानिक प्रस्तुति हो । लेखकले तत्कालीन सामाजिक संरचना र त्यसले व्यक्तिको जीवनमा पार्ने प्रभावलाई अत्यन्त प्रभावकारी ढङ्गले चित्रित गरेका छन् ।&#10;यस संग्रहमा 'नासो' बाहेक 'छिमेकी', 'अभागी', 'परालको आगो', 'सहिद', 'कर्तव्य' जस्ता उत्कृष्ट कथाहरू छन् । 'नासो' केवल कथाहरूको सङ्ग्रह मात्रै होइन, नेपाली समाजको समयानुकूल चित्र हो, जहाँ परम्परा र भावनाबीचको संघर्ष, परिवार र सामाजिक भूमिकाको परिभाषा, तथा मानिसका अन्तर्मनमा लुकेका आकांक्षाहरू गहिरो रूपमा उठाइएका छन् । गुरुप्रसाद मैदानीको सरल, सुस्पष्ट र साहित्यिक शैलीले यो कृतिलाई नेपाली कथासाहित्यमा विशिष्ट स्थान दिलाएको छ ।"></meta>
+    <meta name="book_genre" content="कथासङ्ग्रह"></meta>
+    <meta name="book_slug" content="naaso"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/mero-dui-sabda.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/bhumika.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/naaso.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/chimeki.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/prayashchitta.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/papko-parinam.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/bida.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="text/paralko-aago.xhtml" id="chapter_11" media-type="application/xhtml+xml"/>
+    <item href="text/abhagi.xhtml" id="chapter_12" media-type="application/xhtml+xml"/>
+    <item href="text/sahid.xhtml" id="chapter_13" media-type="application/xhtml+xml"/>
+    <item href="text/kartabya.xhtml" id="chapter_14" media-type="application/xhtml+xml"/>
+    <item href="text/pratyagaman.xhtml" id="chapter_15" media-type="application/xhtml+xml"/>
+    <item href="text/chitako-jwala.xhtml" id="chapter_16" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+    <itemref idref="chapter_11"/>
+    <itemref idref="chapter_12"/>
+    <itemref idref="chapter_13"/>
+    <itemref idref="chapter_14"/>
+    <itemref idref="chapter_15"/>
+    <itemref idref="chapter_16"/>
+  </spine>
+</package>
